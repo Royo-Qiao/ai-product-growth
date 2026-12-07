@@ -1,19 +1,19 @@
-# Contributing to github-repo-seo
+# Contributing to AI Product Growth
 
 ## Development setup
 
-Python 3.10+; runtime and tests use the standard library. No token or network access
-is required for the offline test suite:
+For the GitHub Repo SEO skill, use Python 3.10+. The runtime and tests use the
+standard library. The offline test suite runs without a token or network access:
 
 ```bash
-git clone https://github.com/Royo-Qiao/github-repo-seo.git
-cd github-repo-seo
+git clone https://github.com/Royo-Qiao/ai-product-growth.git
+cd ai-product-growth/skills/github-repo-seo
 python3 -m unittest discover -s tests -v
 ```
 
 For reproducible old/new collector comparisons, see
-[the offline regression cases](evals/README.md). These checks exercise scripts;
-they do not measure model output quality or publicity growth.
+[the offline regression cases](skills/github-repo-seo/evals/README.md). These checks
+exercise the scripts against deterministic API fixtures.
 
 A real API smoke test is optional. It reads GitHub data and may require an existing
 `gh` login or `GH_TOKEN` / `GITHUB_TOKEN`; keep credentials out of reports and tests:

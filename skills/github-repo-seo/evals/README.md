@@ -6,7 +6,7 @@ actual report pipeline against deterministic API fixtures, blocking real network
 access and subprocesses. It does not run a model or test skill triggering, final
 LLM rewriting, search exposure, or marketing outcomes.
 
-From the repository root:
+From the `skills/github-repo-seo` directory:
 
 ```bash
 python3 evals/run_offline.py --skill-root . --scenario 1 --output-dir /tmp/github-repo-seo-eval-1

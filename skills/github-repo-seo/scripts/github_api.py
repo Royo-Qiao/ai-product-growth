@@ -26,7 +26,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 API_BASE = "https://api.github.com"
-USER_AGENT = "github-repo-seo-skill (+https://github.com/Royo-Qiao/github-repo-seo)"
+USER_AGENT = "github-repo-seo-skill (+https://github.com/Royo-Qiao/ai-product-growth)"
 MAX_RETRY_WAIT = 60  # stop rather than retrying before a longer server-requested wait
 
 _TOKEN_CACHE: str | None = None

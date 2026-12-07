@@ -5,7 +5,7 @@
 Please **do not** open a public issue for security vulnerabilities.
 
 Report privately via GitHub's
-[private vulnerability reporting](https://github.com/Royo-Qiao/github-repo-seo/security/advisories/new)
+[private vulnerability reporting](https://github.com/Royo-Qiao/ai-product-growth/security/advisories/new)
 on this repository.
 
 ## Scope
